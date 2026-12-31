@@ -81,6 +81,7 @@ window.MEGA_MENU_DATA = <?= json_encode($megaMenuBrands, JSON_UNESCAPED_UNICODE 
 </script>
 <?= $extra_head ?>
 <script src="<?= bp('js/mega-menu.js') ?>?v=1" defer></script>
+<script src="<?= bp('js/hub-tabs.js') ?>?v=1" defer></script>
 </head>
 <body class="bg-white">
 <!-- ================= СКВОЗНОЙ ХЕДЕР (общий для всех страниц) ================= -->

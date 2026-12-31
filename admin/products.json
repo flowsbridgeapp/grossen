@@ -131,7 +131,23 @@
             "pressure_label": "до 33 бар",
             "temp_range": "−20…+140 °C",
             "analog": "Аналог Grundfos CR",
-            "page_url": "vandjord/nasosy-crv-crv-n/"
+            "page_url": "vandjord/nasosy-crv-crv-n/",
+            "tags": [
+                "до 360 м³/ч",
+                "до 330 м",
+                "−20…+140 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 360 м³/ч",
+                "head": "до 330 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−20…+140 °C",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "tpv",
@@ -153,7 +169,22 @@
             "page_url": "vandjord/centrobezhnye-nasosy/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "до 1870 м³/ч",
+                "до 150 м",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 1870 м³/ч",
+                "head": "до 150 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "tpe",
@@ -175,7 +206,20 @@
             "page_url": "vandjord/centrobezhnye-nasosy/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "—"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            }
         },
         {
             "id": "nbv",
@@ -197,7 +241,22 @@
             "page_url": "vandjord/centrobezhnye-nasosy/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "до 1750 м³/ч",
+                "до 150 м",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 1750 м³/ч",
+                "head": "до 150 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Водоснабжение, Промышленные процессы"
+            }
         },
         {
             "id": "vls",
@@ -219,7 +278,21 @@
             "page_url": "vandjord/centrobezhnye-nasosy/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "до 25000 м³/ч",
+                "до 250 м"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 25000 м³/ч",
+                "head": "до 250 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Водоснабжение, Промышленные процессы"
+            }
         },
         {
             "id": "hydro-me",
@@ -241,7 +314,22 @@
             "page_url": "vandjord/ustanovki-povysheniya-davleniya/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "до 110 м³/ч",
+                "до 167 м",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 110 м³/ч",
+                "head": "до 167 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Водоснабжение, Пожаротушение"
+            }
         },
         {
             "id": "hydro-mx",
@@ -262,7 +350,20 @@
             "page_url": "vandjord/ustanovki-povysheniya-davleniya/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "—"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Пожаротушение"
+            }
         },
         {
             "id": "apv",
@@ -284,7 +385,22 @@
             "page_url": "vandjord/drenazh-kanalizatsiya/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "до 157 м³/ч",
+                "до 57 м",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 157 м³/ч",
+                "head": "до 57 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Водоотведение и КНС, Промышленные процессы"
+            }
         },
         {
             "id": "vdw",
@@ -306,7 +422,21 @@
             "page_url": "vandjord/drenazh-kanalizatsiya/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "до 408 м³/ч",
+                "до 200 м"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 408 м³/ч",
+                "head": "до 200 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Промышленные процессы, Водоотведение и КНС"
+            }
         },
         {
             "id": "vsl-t",
@@ -328,7 +458,21 @@
             "page_url": "vandjord/drenazh-kanalizatsiya/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "до 26 м³/ч",
+                "до 16 м"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 26 м³/ч",
+                "head": "до 16 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Водоотведение и КНС, Промышленные процессы"
+            }
         },
         {
             "id": "sg",
@@ -349,7 +493,22 @@
             "page_url": "vandjord/drenazh-kanalizatsiya/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "до 25 м³/ч",
+                "до 42 м",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 25 м³/ч",
+                "head": "до 42 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Водоотведение и КНС"
+            }
         },
         {
             "id": "vsl",
@@ -371,7 +530,21 @@
             "page_url": "vandjord/drenazh-kanalizatsiya/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "до 1900 м³/ч",
+                "до 66 м"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 1900 м³/ч",
+                "head": "до 66 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Водоотведение и КНС, Промышленные процессы"
+            }
         },
         {
             "id": "vsv",
@@ -392,7 +565,20 @@
             "page_url": "vandjord/drenazh-kanalizatsiya/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "—"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Водоотведение и КНС"
+            }
         },
         {
             "id": "vse",
@@ -414,7 +600,20 @@
             "page_url": "vandjord/drenazh-kanalizatsiya/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "—"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Водоотведение и КНС, Промышленные процессы"
+            }
         },
         {
             "id": "vss",
@@ -436,7 +635,20 @@
             "page_url": "vandjord/drenazh-kanalizatsiya/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "—"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Водоотведение и КНС, Химические реагенты"
+            }
         },
         {
             "id": "prolift",
@@ -457,7 +669,22 @@
             "page_url": "vandjord/drenazh-kanalizatsiya/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "до 71 м³/ч",
+                "до 26,5 м",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 71 м³/ч",
+                "head": "до 26,5 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Водоотведение и КНС"
+            }
         },
         {
             "id": "citilift",
@@ -478,7 +705,20 @@
             "page_url": "vandjord/drenazh-kanalizatsiya/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "—"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Водоотведение и КНС"
+            }
         },
         {
             "id": "basic",
@@ -501,7 +741,22 @@
             "page_url": "vandjord/centrobezhnye-nasosy/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "до 49 м³/ч",
+                "до 20 м",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 49 м³/ч",
+                "head": "до 20 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            }
         },
         {
             "id": "master-s",
@@ -523,7 +778,22 @@
             "page_url": "vandjord/centrobezhnye-nasosy/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "до 4 м³/ч",
+                "до 7,5 м",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 4 м³/ч",
+                "head": "до 7,5 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            }
         },
         {
             "id": "mega",
@@ -545,7 +815,21 @@
             "page_url": "vandjord/centrobezhnye-nasosy/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "до 36 м³/ч",
+                "до 18 м"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 36 м³/ч",
+                "head": "до 18 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            }
         },
         {
             "id": "control-lcv",
@@ -564,7 +848,23 @@
             "page_url": "vandjord/avtomatica-i-prinadlezhnosti/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "шкаф управления",
+                "DOL/Y-Δ/Soft",
+                "IP54/IP65",
+                "—"
+            ],
+            "compare": {
+                "impeller": "—",
+                "dn": "—",
+                "flow": "—",
+                "head": "—",
+                "power": "по схеме",
+                "free_pass": "—",
+                "medium": "по условиям",
+                "use": "по каталогу"
+            }
         },
         {
             "id": "cue",
@@ -583,7 +883,24 @@
             "page_url": "vandjord/avtomatica-i-prinadlezhnosti/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "ЧРП",
+                "PID-регулирование",
+                "4–20 мА",
+                "—",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "—",
+                "dn": "—",
+                "flow": "—",
+                "head": "—",
+                "power": "по схеме",
+                "free_pass": "—",
+                "medium": "по условиям",
+                "use": "по каталогу"
+            }
         },
         {
             "id": "io",
@@ -602,7 +919,23 @@
             "page_url": "vandjord/avtomatica-i-prinadlezhnosti/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "модуль ввода-вывода",
+                "RS-485",
+                "DIN-рейка",
+                "—"
+            ],
+            "compare": {
+                "impeller": "—",
+                "dn": "—",
+                "flow": "—",
+                "head": "—",
+                "power": "по схеме",
+                "free_pass": "—",
+                "medium": "по условиям",
+                "use": "по каталогу"
+            }
         },
         {
             "id": "ms1",
@@ -621,7 +954,24 @@
             "page_url": "vandjord/avtomatica-i-prinadlezhnosti/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "поплавковое реле",
+                "IP68",
+                "2–3 ступени",
+                "—",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "—",
+                "dn": "—",
+                "flow": "—",
+                "head": "—",
+                "power": "по схеме",
+                "free_pass": "—",
+                "medium": "по условиям",
+                "use": "по каталогу"
+            }
         },
         {
             "id": "nct",
@@ -640,7 +990,23 @@
             "page_url": "vandjord/avtomatica-i-prinadlezhnosti/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "гидростатический датчик",
+                "4–20 мА",
+                "непрерывный замер",
+                "—"
+            ],
+            "compare": {
+                "impeller": "—",
+                "dn": "—",
+                "flow": "—",
+                "head": "—",
+                "power": "по схеме",
+                "free_pass": "—",
+                "medium": "по условиям",
+                "use": "по каталогу"
+            }
         },
         {
             "id": "dm",
@@ -663,7 +1029,21 @@
             "page_url": "vandjord/dozirovochnye-nasosy/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "—",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Химические реагенты, Водоснабжение"
+            }
         },
         {
             "id": "jlm",
@@ -685,7 +1065,20 @@
             "page_url": "vandjord/dozirovochnye-nasosy/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "—"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Химические реагенты, Водоснабжение"
+            }
         },
         {
             "id": "jbb",
@@ -707,7 +1100,20 @@
             "page_url": "vandjord/dozirovochnye-nasosy/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "—"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Химические реагенты, Промышленные процессы"
+            }
         },
         {
             "id": "jpx",
@@ -729,7 +1135,20 @@
             "page_url": "vandjord/dozirovochnye-nasosy/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "—"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Химические реагенты, Промышленные процессы"
+            }
         },
         {
             "id": "jypx",
@@ -751,7 +1170,20 @@
             "page_url": "vandjord/dozirovochnye-nasosy/",
             "pressure_max": null,
             "pressure_label": null,
-            "temp_range": null
+            "temp_range": null,
+            "tags": [
+                "—"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "по каталогу",
+                "use": "Химические реагенты, Промышленные процессы"
+            }
         },
         {
             "id": "cr",
@@ -866,7 +1298,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "вертикальный",
+                "многоступенчатый",
+                "нерж. сталь AISI 304",
+                "до 336 м³/ч (CR 215)",
+                "до 362 м",
+                "−30…+120 °C"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "до 336 м³/ч (CR 215)",
+                "head": "до 362 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−30…+120 °C",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "cre",
@@ -948,7 +1398,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "частотное регулирование",
+                "энергоэффективный",
+                "до 336 м³/ч",
+                "до 362 м",
+                "−30…+120 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "до 336 м³/ч",
+                "head": "до 362 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−30…+120 °C",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "cri",
@@ -1038,7 +1506,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "нерж. сталь AISI 316",
+                "агрессивные среды",
+                "до 336 м³/ч",
+                "до 362 м",
+                "−30…+120 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "до 336 м³/ч",
+                "head": "до 362 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "Агрессивные среды",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "crie",
@@ -1124,7 +1610,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "нерж. сталь AISI 316",
+                "агрессивные среды",
+                "до 336 м³/ч",
+                "до 362 м",
+                "−30…+120 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "до 336 м³/ч",
+                "head": "до 362 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "Агрессивные среды",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "crn",
@@ -1209,7 +1713,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "вертикальный",
+                "многоступенчатый",
+                "нерж. сталь AISI 304",
+                "до 400 м³/ч (CRN 255)",
+                "до 410 м (CRN-SF / CRNE-HS)",
+                "−30…+120 °C"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "до 400 м³/ч (CRN 255)",
+                "head": "до 410 м (CRN-SF / CRNE-HS)",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−30…+120 °C",
+                "use": "Водоснабжение, Промышленные процессы"
+            }
         },
         {
             "id": "crne",
@@ -1290,7 +1812,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "частотное регулирование",
+                "энергоэффективный",
+                "до 400 м³/ч",
+                "до 410 м",
+                "−30…+120 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "до 400 м³/ч",
+                "head": "до 410 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−30…+120 °C",
+                "use": "Водоснабжение, Промышленные процессы"
+            }
         },
         {
             "id": "crt",
@@ -1368,7 +1908,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "вертикальный",
+                "многоступенчатый",
+                "нерж. сталь AISI 304",
+                "до 26 м³/ч",
+                "по типоразмеру",
+                "−20…+120 °C"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "до 26 м³/ч",
+                "head": "по типоразмеру",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−20…+120 °C",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "crte",
@@ -1433,7 +1991,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "вертикальный",
+                "многоступенчатый",
+                "нерж. сталь AISI 304",
+                "до 26 м³/ч",
+                "по типоразмеру",
+                "−20…+120 °C"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "до 26 м³/ч",
+                "head": "по типоразмеру",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−20…+120 °C",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "magna3",
@@ -1546,7 +2122,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "премиум",
+                "мониторинг",
+                "EEI ≤ 0.20",
+                "до 73 м³/ч",
+                "до 18 м",
+                "−10…+110 °C"
+            ],
+            "compare": {
+                "impeller": "Мокрый ротор",
+                "dn": "по каталогу",
+                "flow": "до 73 м³/ч",
+                "head": "до 18 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−10…+110 °C",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            }
         },
         {
             "id": "magna1",
@@ -1600,7 +2194,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "циркуляционный",
+                "EEI ≤ 0.20",
+                "до 69 м³/ч (одинарный), до 111 м³/ч (сдвоенный D)",
+                "до 17 м",
+                "−10…+110 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Мокрый ротор",
+                "dn": "по каталогу",
+                "flow": "до 69 м³/ч (одинарный), до 111 м³/ч (сдвоенный D)",
+                "head": "до 17 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−10…+110 °C",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            }
         },
         {
             "id": "up",
@@ -1681,7 +2293,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "циркуляционный",
+                "EEI ≤ 0.20",
+                "по типоразмеру (например, 6,83 м³/ч для UPS 32-100)",
+                "до 12 м",
+                "−25…+110 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Мокрый ротор",
+                "dn": "по каталогу",
+                "flow": "по типоразмеру (например, 6,83 м³/ч для UPS 32-100)",
+                "head": "до 12 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−25…+110 °C",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            }
         },
         {
             "id": "ups-100",
@@ -1762,7 +2392,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "циркуляционный",
+                "EEI ≤ 0.20",
+                "по типоразмеру (например, 6,83 м³/ч для UPS 32-100)",
+                "до 12 м",
+                "−25…+110 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Мокрый ротор",
+                "dn": "по каталогу",
+                "flow": "по типоразмеру (например, 6,83 м³/ч для UPS 32-100)",
+                "head": "до 12 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−25…+110 °C",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            }
         },
         {
             "id": "ups-200",
@@ -1843,7 +2491,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "циркуляционный",
+                "EEI ≤ 0.20",
+                "по типоразмеру",
+                "до 12 м",
+                "−10…+110 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Мокрый ротор",
+                "dn": "по каталогу",
+                "flow": "по типоразмеру",
+                "head": "до 12 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−10…+110 °C",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            }
         },
         {
             "id": "upsd",
@@ -1923,7 +2589,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "циркуляционный",
+                "EEI ≤ 0.20",
+                "по типоразмеру (сдвоенный насос)",
+                "до 12 м",
+                "−10…+110 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Мокрый ротор",
+                "dn": "по каталогу",
+                "flow": "по типоразмеру (сдвоенный насос)",
+                "head": "до 12 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−10…+110 °C",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            }
         },
         {
             "id": "alpha1-l",
@@ -1977,7 +2661,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "циркуляционный",
+                "EEI ≤ 0.20",
+                "до 4 м³/ч",
+                "до 15 м",
+                "0…+110 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Мокрый ротор",
+                "dn": "по каталогу",
+                "flow": "до 4 м³/ч",
+                "head": "до 15 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+110 °C",
+                "use": "Теплоснабжение и отопление, Горячее водоснабжение"
+            }
         },
         {
             "id": "alpha2",
@@ -2031,7 +2733,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "AUTOADAPT",
+                "EEI ≤ 0.20",
+                "до 4 м³/ч",
+                "до 8 м",
+                "0…+110 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Мокрый ротор",
+                "dn": "по каталогу",
+                "flow": "до 4 м³/ч",
+                "head": "до 8 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+110 °C",
+                "use": "Теплоснабжение и отопление, Горячее водоснабжение"
+            }
         },
         {
             "id": "alpha2-l",
@@ -2085,7 +2805,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "AUTOADAPT",
+                "EEI ≤ 0.20",
+                "до 4 м³/ч",
+                "до 8 м",
+                "0…+110 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Мокрый ротор",
+                "dn": "по каталогу",
+                "flow": "до 4 м³/ч",
+                "head": "до 8 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+110 °C",
+                "use": "Теплоснабжение и отопление, Горячее водоснабжение"
+            }
         },
         {
             "id": "alpha2-n",
@@ -2139,7 +2877,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "AUTOADAPT",
+                "EEI ≤ 0.20",
+                "до 4 м³/ч",
+                "до 8 м",
+                "0…+110 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Мокрый ротор",
+                "dn": "по каталогу",
+                "flow": "до 4 м³/ч",
+                "head": "до 8 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+110 °C",
+                "use": "Теплоснабжение и отопление, Горячее водоснабжение"
+            }
         },
         {
             "id": "alpha3",
@@ -2193,7 +2949,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "AUTOADAPT",
+                "Grundfos GO",
+                "EEI ≤ 0.20",
+                "до 4 м³/ч",
+                "до 8 м",
+                "0…+110 °C"
+            ],
+            "compare": {
+                "impeller": "Мокрый ротор",
+                "dn": "по каталогу",
+                "flow": "до 4 м³/ч",
+                "head": "до 8 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+110 °C",
+                "use": "Теплоснабжение и отопление, Горячее водоснабжение"
+            }
         },
         {
             "id": "tp",
@@ -2291,7 +3065,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "ин-лайн",
+                "IE3",
+                "до 72,8 м³/ч (в зависимости от типоразмера)",
+                "до 27 м",
+                "−25…+140 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Осевое, ин-лайн",
+                "dn": "по каталогу",
+                "flow": "до 72,8 м³/ч (в зависимости от типоразмера)",
+                "head": "до 27 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−25…+140 °C",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            }
         },
         {
             "id": "tpd",
@@ -2389,7 +3181,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "ин-лайн",
+                "IE3",
+                "до 72,8 м³/ч (в зависимости от типоразмера)",
+                "до 27 м",
+                "−25…+140 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Осевое, ин-лайн",
+                "dn": "по каталогу",
+                "flow": "до 72,8 м³/ч (в зависимости от типоразмера)",
+                "head": "до 27 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−25…+140 °C",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            }
         },
         {
             "id": "tped",
@@ -2487,7 +3297,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "ин-лайн",
+                "IE3",
+                "до 72,8 м³/ч (в зависимости от типоразмера)",
+                "до 27 м",
+                "−25…+140 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Осевое, ин-лайн",
+                "dn": "по каталогу",
+                "flow": "до 72,8 м³/ч (в зависимости от типоразмера)",
+                "head": "до 27 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−25…+140 °C",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            }
         },
         {
             "id": "tpe2",
@@ -2552,7 +3380,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "ин-лайн",
+                "ЧРП встроен",
+                "IE4",
+                "до 72,8 м³/ч (в зависимости от типоразмера)",
+                "до 27 м",
+                "−25…+140 °C"
+            ],
+            "compare": {
+                "impeller": "Осевое, ин-лайн",
+                "dn": "по каталогу",
+                "flow": "до 72,8 м³/ч (в зависимости от типоразмера)",
+                "head": "до 27 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−25…+140 °C",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            }
         },
         {
             "id": "tpe3",
@@ -2617,7 +3463,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "ин-лайн",
+                "ЧРП встроен",
+                "IE5",
+                "до 72,8 м³/ч (в зависимости от типоразмера)",
+                "до 27 м",
+                "−25…+140 °C"
+            ],
+            "compare": {
+                "impeller": "Осевое, ин-лайн",
+                "dn": "по каталогу",
+                "flow": "до 72,8 м³/ч (в зависимости от типоразмера)",
+                "head": "до 27 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−25…+140 °C",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            }
         },
         {
             "id": "nb",
@@ -2727,7 +3591,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "консольный",
+                "IE1",
+                "до 1000 м³/ч (чугун, 50 Гц)[reference:0]",
+                "до 160 м (зависит от типоразмера и числа полюсов)[reference:1]",
+                "−25…+140 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Радиальное, консольное",
+                "dn": "по каталогу",
+                "flow": "до 1000 м³/ч (чугун, 50 Гц)[reference:0]",
+                "head": "до 160 м (зависит от типоразмера и числа полюсов)[reference:1]",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−25…+140 °C",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "nbe",
@@ -2804,7 +3686,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "консольный",
+                "ЧРП встроен",
+                "до 420 м³/ч[reference:6]",
+                "до 90 м[reference:7]",
+                "−25…+140 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Радиальное, консольное",
+                "dn": "по каталогу",
+                "flow": "до 420 м³/ч[reference:6]",
+                "head": "до 90 м[reference:7]",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−25…+140 °C",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "nbg",
@@ -2902,7 +3802,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "консольный",
+                "высокая температура",
+                "до +200°C",
+                "до 2100 м³/ч (чугун, 50 Гц)[reference:13]",
+                "до 160 м (зависит от типоразмера)[reference:14]",
+                "−25…+140 °C"
+            ],
+            "compare": {
+                "impeller": "Радиальное, консольное",
+                "dn": "по каталогу",
+                "flow": "до 2100 м³/ч (чугун, 50 Гц)[reference:13]",
+                "head": "до 160 м (зависит от типоразмера)[reference:14]",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−25…+140 °C",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "nbge",
@@ -2979,7 +3897,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "консольный",
+                "высокая температура",
+                "до +200°C",
+                "до 420 м³/ч (аналогично NBE)[reference:19]",
+                "до 90 м[reference:20]",
+                "−25…+140 °C"
+            ],
+            "compare": {
+                "impeller": "Радиальное, консольное",
+                "dn": "по каталогу",
+                "flow": "до 420 м³/ч (аналогично NBE)[reference:19]",
+                "head": "до 90 м[reference:20]",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−25…+140 °C",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "nk",
@@ -3077,7 +4013,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "консольный",
+                "IE1",
+                "до 2400 м³/ч (чугун, 50 Гц)[reference:26]",
+                "до 200 м (по данным широкой гаммы)[reference:27]",
+                "−25…+140 °C (опция до +200 °C)[reference:29]",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Радиальное, консольное",
+                "dn": "по каталогу",
+                "flow": "до 2400 м³/ч (чугун, 50 Гц)[reference:26]",
+                "head": "до 200 м (по данным широкой гаммы)[reference:27]",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−25…+140 °C (опция до +200 °C)[reference:29]",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "nke",
@@ -3154,7 +4108,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "консольный",
+                "ЧРП встроен",
+                "до 420 м³/ч (серия 2000, аналогично NBE)[reference:34]",
+                "до 90 м (серия 2000)[reference:35]",
+                "−25…+140 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Радиальное, консольное",
+                "dn": "по каталогу",
+                "flow": "до 420 м³/ч (серия 2000, аналогично NBE)[reference:34]",
+                "head": "до 90 м (серия 2000)[reference:35]",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−25…+140 °C",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "nkg",
@@ -3252,7 +4224,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "консольный",
+                "высокая температура",
+                "до +200°C",
+                "до 5900 м³/ч (чугун, 50 Гц)[reference:40]",
+                "до 240 м[reference:41]",
+                "−25…+140 °C (опция до +200 °C)[reference:43]"
+            ],
+            "compare": {
+                "impeller": "Радиальное, консольное",
+                "dn": "по каталогу",
+                "flow": "до 5900 м³/ч (чугун, 50 Гц)[reference:40]",
+                "head": "до 240 м[reference:41]",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−25…+140 °C (опция до +200 °C)[reference:43]",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "nkge",
@@ -3329,7 +4319,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "консольный",
+                "высокая температура",
+                "до +200°C",
+                "до 1200 м³/ч (нерж. сталь, 50 Гц)[reference:48]",
+                "до 160 м (зависит от типоразмера)[reference:49]",
+                "−25…+140 °C"
+            ],
+            "compare": {
+                "impeller": "Радиальное, консольное",
+                "dn": "по каталогу",
+                "flow": "до 1200 м³/ч (нерж. сталь, 50 Гц)[reference:48]",
+                "head": "до 160 м (зависит от типоразмера)[reference:49]",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−25…+140 °C",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "cm",
@@ -3416,7 +4424,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "горизонтальный",
+                "многоступенчатый",
+                "до 36 м³/ч",
+                "до 120 м",
+                "−30…+120 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "до 36 м³/ч",
+                "head": "до 120 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−30…+120 °C",
+                "use": "Водоснабжение, Повышение давления"
+            }
         },
         {
             "id": "cme",
@@ -3499,7 +4525,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "горизонтальный",
+                "многоступенчатый",
+                "ЧРП встроен",
+                "до 36 м³/ч",
+                "до 120 м",
+                "−30…+120 °C"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "до 36 м³/ч",
+                "head": "до 120 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−30…+120 °C",
+                "use": "Водоснабжение, Повышение давления"
+            }
         },
         {
             "id": "ls",
@@ -3565,7 +4609,24 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "горизонтальный",
+                "многоступенчатый",
+                "до 3000 м³/ч",
+                "по типоразмеру (зависит от числа полюсов и диаметра колеса)",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "до 3000 м³/ч",
+                "head": "по типоразмеру (зависит от числа полюсов и диаметра колеса)",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "lsv",
@@ -3631,7 +4692,24 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "горизонтальный",
+                "многоступенчатый",
+                "до 3000 м³/ч",
+                "по типоразмеру",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "до 3000 м³/ч",
+                "head": "по типоразмеру",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "mtr",
@@ -3703,7 +4781,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "полупогружной",
+                "станки",
+                "СОЖ",
+                "до 300 л/мин (MTH); для MTR — по типоразмеру",
+                "до 374 м (для серии MTR/MTRE)",
+                "−10…+90 °C"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое, полупогружное",
+                "dn": "по каталогу",
+                "flow": "до 300 л/мин (MTH); для MTR — по типоразмеру",
+                "head": "до 374 м (для серии MTR/MTRE)",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−10…+90 °C",
+                "use": "Промышленные процессы, Холодоснабжение"
+            }
         },
         {
             "id": "mtre",
@@ -3771,7 +4867,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "полупогружной",
+                "ЧРП встроен",
+                "станки",
+                "по типоразмеру",
+                "до 374 м",
+                "−10…+90 °C"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое, полупогружное",
+                "dn": "по каталогу",
+                "flow": "по типоразмеру",
+                "head": "до 374 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−10…+90 °C",
+                "use": "Промышленные процессы, Холодоснабжение"
+            }
         },
         {
             "id": "spk",
@@ -3834,7 +4948,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "полупогружной",
+                "станки",
+                "СОЖ",
+                "по типоразмеру",
+                "−10…+90 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое, полупогружное",
+                "dn": "по каталогу",
+                "flow": "по типоразмеру",
+                "head": "по типоразмеру",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−10…+90 °C",
+                "use": "Промышленные процессы, Холодоснабжение"
+            }
         },
         {
             "id": "mth",
@@ -3897,7 +5029,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "полупогружной",
+                "станки",
+                "СОЖ",
+                "до 300 л/мин",
+                "по типоразмеру",
+                "−10…+90 °C"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое, полупогружное",
+                "dn": "по каталогу",
+                "flow": "до 300 л/мин",
+                "head": "по типоразмеру",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−10…+90 °C",
+                "use": "Промышленные процессы, Холодоснабжение"
+            }
         },
         {
             "id": "mta",
@@ -3956,7 +5106,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "полупогружной",
+                "станки",
+                "СОЖ",
+                "по типоразмеру",
+                "−10…+90 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое, полупогружное",
+                "dn": "по каталогу",
+                "flow": "по типоразмеру",
+                "head": "по типоразмеру",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−10…+90 °C",
+                "use": "Промышленные процессы, Холодоснабжение"
+            }
         },
         {
             "id": "mts",
@@ -4002,7 +5170,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "полупогружной",
+                "станки",
+                "СОЖ",
+                "по типоразмеру",
+                "−10…+90 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое, полупогружное",
+                "dn": "по каталогу",
+                "flow": "по типоразмеру",
+                "head": "по типоразмеру",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−10…+90 °C",
+                "use": "Промышленные процессы, Холодоснабжение"
+            }
         },
         {
             "id": "bm",
@@ -4074,7 +5260,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "готовая установка",
+                "каскад",
+                "типоразмеры BM 4, BM 8, BM 77, BM 95",
+                "высоконапорные (до 82,7 бар)",
+                "до +45 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "—",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по схеме",
+                "free_pass": "—",
+                "medium": "до +45 °C",
+                "use": "Водоснабжение, Промышленные процессы"
+            }
         },
         {
             "id": "hydro-mpc",
@@ -4133,7 +5337,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "готовая установка",
+                "2–6 насосов",
+                "ЧРП",
+                "до 1380 м³/ч",
+                "до 155 м",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "—",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по схеме",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Водоснабжение, Повышение давления"
+            }
         },
         {
             "id": "hydro-multi",
@@ -4187,7 +5409,24 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "готовая установка",
+                "каскад",
+                "до 140 м³/ч (Hydro Multi-E)",
+                "до 153 м (Hydro Multi-E)",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "—",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по схеме",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Водоснабжение, Повышение давления"
+            }
         },
         {
             "id": "hydro-en",
@@ -4240,7 +5479,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "пожаротушение",
+                "электродвигатель",
+                "сертификат",
+                "по типоразмеру (например, 104,4 м³/ч для Hydro EN 50-200/194)",
+                "по типоразмеру (согласно EN 12845)",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "—",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по схеме",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Пожаротушение"
+            }
         },
         {
             "id": "fire-nkf",
@@ -4289,7 +5546,24 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "пожаротушение",
+                "дизель",
+                "сертификат",
+                "по типоразмеру",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "—",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по схеме",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Пожаротушение"
+            }
         },
         {
             "id": "fire-hsef",
@@ -4346,7 +5620,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "пожаротушение",
+                "дизель",
+                "сертификат",
+                "до 1350 м³/ч",
+                "до 145 м",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "—",
+                "dn": "по каталогу",
+                "flow": "—",
+                "head": "—",
+                "power": "по схеме",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Пожаротушение"
+            }
         },
         {
             "id": "dda",
@@ -4401,7 +5693,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "цифровой",
+                "до 200 л/ч",
+                "мембранный",
+                "0,0025 – 30 л/ч",
+                "макс. 16 бар",
+                "0…+40 °C (окружающая среда)"
+            ],
+            "compare": {
+                "impeller": "Мембранное",
+                "dn": "по каталогу",
+                "flow": "0,0025 – 30 л/ч",
+                "head": "до 16 бар",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+40 °C (окружающая среда)",
+                "use": "Водоподготовка, Промышленные процессы"
+            }
         },
         {
             "id": "ddc",
@@ -4456,7 +5766,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "цифровой",
+                "до 15 л/ч",
+                "мембранный",
+                "0,0025 – 30 л/ч (аналогично DDA)",
+                "макс. 16 бар",
+                "0…+40 °C (окружающая среда)"
+            ],
+            "compare": {
+                "impeller": "Мембранное",
+                "dn": "по каталогу",
+                "flow": "0,0025 – 30 л/ч (аналогично DDA)",
+                "head": "до 16 бар",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+40 °C (окружающая среда)",
+                "use": "Водоподготовка, Промышленные процессы"
+            }
         },
         {
             "id": "dde",
@@ -4511,7 +5839,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "дозировочный",
+                "мембранный",
+                "макс. 200 л/ч",
+                "макс. 10 бар",
+                "0…+40 °C (окружающая среда)",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Мембранное",
+                "dn": "по каталогу",
+                "flow": "макс. 200 л/ч",
+                "head": "до 10 бар",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+40 °C (окружающая среда)",
+                "use": "Водоподготовка, Промышленные процессы"
+            }
         },
         {
             "id": "dme",
@@ -4566,7 +5912,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "Smart Digital",
+                "до 940 л/ч",
+                "мембранный",
+                "до 10 бар",
+                "0…+40 °C (окружающая среда)",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Мембранное",
+                "dn": "по каталогу",
+                "flow": "до 940 л/ч",
+                "head": "до 10 бар",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+40 °C (окружающая среда)",
+                "use": "Водоподготовка, Промышленные процессы"
+            }
         },
         {
             "id": "dmx",
@@ -4634,7 +5998,24 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "дозировочный",
+                "мембранный",
+                "по типоразмеру (например, DMX 35-10 — 35 л/ч при 10 бар)",
+                "по типоразмеру (до 10 бар для DMX 35-10)",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Мембранное",
+                "dn": "по каталогу",
+                "flow": "по типоразмеру (например, DMX 35-10 — 35 л/ч при 10 бар)",
+                "head": "до 10 бар",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Водоподготовка, Промышленные процессы"
+            }
         },
         {
             "id": "dmh",
@@ -4706,7 +6087,24 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "дозировочный",
+                "мембранный",
+                "до 1150 л/ч (DMH 1150)",
+                "по типоразмеру (например, DMH 31-200 — при 200 бар)",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "Мембранное",
+                "dn": "по каталогу",
+                "flow": "до 1150 л/ч (DMH 1150)",
+                "head": "по типоразмеру (до 200 бар для DMH 31-200)",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Водоподготовка, Промышленные процессы"
+            }
         },
         {
             "id": "sq",
@@ -4763,7 +6161,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "скважинный",
+                "высокий напор",
+                "IP68",
+                "макс. 9 м³/ч",
+                "макс. 210 м",
+                "0…+40 °C"
+            ],
+            "compare": {
+                "impeller": "Центробежное, многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "макс. 9 м³/ч",
+                "head": "макс. 210 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+40 °C",
+                "use": "Водоснабжение"
+            }
         },
         {
             "id": "sqe",
@@ -4820,7 +6236,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "скважинный",
+                "высокий напор",
+                "IP68",
+                "макс. 9 м³/ч",
+                "макс. 210 м",
+                "0…+40 °C"
+            ],
+            "compare": {
+                "impeller": "Центробежное, многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "макс. 9 м³/ч",
+                "head": "макс. 210 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+40 °C",
+                "use": "Водоснабжение"
+            }
         },
         {
             "id": "sqflex",
@@ -4878,7 +6312,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "скважинный",
+                "высокий напор",
+                "IP68",
+                "по типоразмеру (например, 20 м³/сутки)",
+                "макс. 120 м",
+                "0…+40 °C"
+            ],
+            "compare": {
+                "impeller": "Центробежное, многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "по типоразмеру (например, 20 м³/сутки)",
+                "head": "макс. 120 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+40 °C",
+                "use": "Водоснабжение, Ирригация"
+            }
         },
         {
             "id": "unilift",
@@ -4944,7 +6396,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "дренажный",
+                "компактный",
+                "поплавок",
+                "IP68",
+                "4 л/с (Unilift AP)",
+                "до 10 м"
+            ],
+            "compare": {
+                "impeller": "Вихревое",
+                "dn": "по каталогу",
+                "flow": "4 л/с (Unilift AP)",
+                "head": "до 10 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+50 °C (кратковременно +70 °C)",
+                "use": "Водоотведение и КНС"
+            }
         },
         {
             "id": "dp",
@@ -5002,7 +6472,23 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "до 14 л/с",
+                "до 25 м",
+                "0…+40 °C (кратковременно +60 °C)",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 14 л/с",
+                "head": "до 25 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+40 °C (кратковременно +60 °C)",
+                "use": "Водоотведение и КНС, Канализация"
+            }
         },
         {
             "id": "ef",
@@ -5059,7 +6545,23 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "до 12 л/с",
+                "до 23 м",
+                "0…+40 °C (кратковременно +60 °C)",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 12 л/с",
+                "head": "до 23 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+40 °C (кратковременно +60 °C)",
+                "use": "Канализация"
+            }
         },
         {
             "id": "seg",
@@ -5108,7 +6610,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "режущий механизм",
+                "волокна",
+                "IP68",
+                "по типоразмеру (в составе SE/SL до 83 л/с)",
+                "по типоразмеру",
+                "0…+40 °C"
+            ],
+            "compare": {
+                "impeller": "Режущее",
+                "dn": "по каталогу",
+                "flow": "по типоразмеру (в составе SE/SL до 83 л/с)",
+                "head": "по типоразмеру",
+                "power": "по каталогу",
+                "free_pass": "Измельчение",
+                "medium": "0…+40 °C",
+                "use": "Канализация"
+            }
         },
         {
             "id": "sl",
@@ -5165,7 +6685,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "2-канальное колесо",
+                "включения",
+                "IP68",
+                "до 83 л/с (SE/SL)",
+                "до 46 м",
+                "0…+40 °C"
+            ],
+            "compare": {
+                "impeller": "2-канальное",
+                "dn": "по каталогу",
+                "flow": "до 83 л/с (SE/SL)",
+                "head": "до 46 м",
+                "power": "по каталогу",
+                "free_pass": "по каталогу",
+                "medium": "0…+40 °C",
+                "use": "Канализация"
+            }
         },
         {
             "id": "se",
@@ -5222,7 +6760,25 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "крупный",
+                "2-канальное колесо",
+                "IP68",
+                "до 83 л/с (SE/SL)",
+                "до 44 м",
+                "0…+40 °C"
+            ],
+            "compare": {
+                "impeller": "2-канальное",
+                "dn": "по каталогу",
+                "flow": "до 83 л/с (SE/SL)",
+                "head": "до 44 м",
+                "power": "по каталогу",
+                "free_pass": "по каталогу",
+                "medium": "0…+40 °C",
+                "use": "Канализация"
+            }
         },
         {
             "id": "sololift2",
@@ -5301,7 +6857,23 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "до 12 м³/ч",
+                "до 9 м",
+                "0…+75 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 12 м³/ч",
+                "head": "до 9 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+75 °C",
+                "use": "Канализация"
+            }
         },
         {
             "id": "multilift",
@@ -5346,7 +6918,22 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "по типоразмеру (зависит от установленных насосов)",
+                "по типоразмеру",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "по типоразмеру (зависит от установленных насосов)",
+                "head": "по типоразмеру",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Канализация"
+            }
         },
         {
             "id": "s",
@@ -5472,7 +7059,23 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "до 1000 л/с (3600 м³/ч)",
+                "до 116 м",
+                "0…+40 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 1000 л/с (3600 м³/ч)",
+                "head": "до 116 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "0…+40 °C",
+                "use": "Канализация, Сточные воды"
+            }
         },
         {
             "id": "rv",
@@ -5499,6 +7102,24 @@
             "temp_range": "",
             "analog": "",
             "page_url": "ridan/centrifugal/",
+            "tags": [
+                "ин-лайн",
+                "DN 32–100",
+                "PN 16",
+                "фланцы по ГОСТ",
+                "до 900 м³/ч",
+                "до 81 м"
+            ],
+            "compare": {
+                "impeller": "Осевое, ин-лайн",
+                "dn": "32–100",
+                "flow": "до 900 м³/ч",
+                "head": "до 81 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            },
             "specs": [
                 {
                     "group": "Общие параметры",
@@ -5582,6 +7203,22 @@
             "temp_range": "",
             "analog": "",
             "page_url": "ridan/centrifugal/",
+            "tags": [
+                "вертикальный",
+                "многоступенчатый",
+                "до 95 м³/ч",
+                "до 250 м"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "до 95 м³/ч",
+                "head": "до 250 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            },
             "specs": [
                 {
                     "group": "Общие параметры",
@@ -5663,6 +7300,21 @@
             "temp_range": "",
             "analog": "",
             "page_url": "ridan/circulators/",
+            "tags": [
+                "мокрый ротор",
+                "3 ступени",
+                "чугун"
+            ],
+            "compare": {
+                "impeller": "Мокрый ротор",
+                "dn": "по каталогу",
+                "flow": "",
+                "head": "",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            },
             "specs": [
                 {
                     "group": "Общие параметры",
@@ -5734,6 +7386,23 @@
             "temp_range": "",
             "analog": "",
             "page_url": "ridan/centrifugal/",
+            "tags": [
+                "горизонтальный",
+                "многоступенчатый",
+                "фланцы по ГОСТ",
+                "до 20 м³/ч",
+                "до 50 м"
+            ],
+            "compare": {
+                "impeller": "Многоступенчатое",
+                "dn": "по каталогу",
+                "flow": "до 20 м³/ч",
+                "head": "до 50 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            },
             "specs": [
                 {
                     "group": "Общие параметры",
@@ -5861,7 +7530,24 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "погружной",
+                "поплавок",
+                "чугун",
+                "до 12 м³/ч",
+                "до 11 м"
+            ],
+            "compare": {
+                "impeller": "Полуоткрытое / вихревое",
+                "dn": "по каталогу",
+                "flow": "до 12 м³/ч",
+                "head": "до 11 м",
+                "power": "по каталогу",
+                "free_pass": "по каталогу",
+                "medium": "",
+                "use": "Водоотведение и КНС"
+            }
         },
         {
             "id": "rwe",
@@ -5886,6 +7572,21 @@
             "temp_range": "",
             "analog": "",
             "page_url": "ridan/circulators/",
+            "tags": [
+                "мокрый ротор",
+                "ECM",
+                "электронное регулирование"
+            ],
+            "compare": {
+                "impeller": "Мокрый ротор",
+                "dn": "по каталогу",
+                "flow": "",
+                "head": "",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Теплоснабжение и отопление, Холодоснабжение"
+            },
             "specs": [
                 {
                     "group": "Общие параметры",
@@ -6009,7 +7710,21 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "до 95 м³/ч",
+                "до 250 м"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 95 м³/ч",
+                "head": "до 250 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            }
         },
         {
             "id": "rh",
@@ -6036,6 +7751,22 @@
             "temp_range": "",
             "analog": "",
             "page_url": "ridan/centrifugal/",
+            "tags": [
+                "консольный",
+                "фланцы по ГОСТ",
+                "до 600 м³/ч",
+                "до 130 м"
+            ],
+            "compare": {
+                "impeller": "Радиальное, консольное",
+                "dn": "по каталогу",
+                "flow": "до 600 м³/ч",
+                "head": "до 130 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            },
             "specs": [
                 {
                     "group": "Общие параметры",
@@ -6111,6 +7842,22 @@
             "temp_range": "",
             "analog": "",
             "page_url": "ridan/centrifugal/",
+            "tags": [
+                "консольный",
+                "крупный",
+                "до 1500 м³/ч",
+                "до 136 м"
+            ],
+            "compare": {
+                "impeller": "Радиальное, консольное",
+                "dn": "по каталогу",
+                "flow": "до 1500 м³/ч",
+                "head": "до 136 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Водоснабжение, Теплоснабжение и отопление"
+            },
             "specs": [
                 {
                     "group": "Общие параметры",
@@ -6230,7 +7977,21 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "до 12 м³/ч",
+                "до 11 м"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "до 12 м³/ч",
+                "head": "до 11 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "",
+                "use": "Водоотведение и КНС"
+            }
         },
         {
             "id": "shinhoo-mega",
@@ -6350,7 +8111,23 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "6 — 11 м³/ч",
+                "6 — 10 м",
+                "−30…+110 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "6 — 11 м³/ч",
+                "head": "6 — 10 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−30…+110 °C",
+                "use": "Теплоснабжение и отопление, Кондиционирование"
+            }
         },
         {
             "id": "shinhoo-mega-s",
@@ -6474,7 +8251,23 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "32,5 — 35 м³/ч",
+                "12 — 18 м",
+                "+2…+110 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "32,5 — 35 м³/ч",
+                "head": "12 — 18 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "+2…+110 °C",
+                "use": "Теплоснабжение и отопление, Кондиционирование"
+            }
         },
         {
             "id": "shinhoo-mega-plus",
@@ -6590,7 +8383,23 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "6 — 11,5 м³/ч",
+                "6 — 12,8 м",
+                "−20…+110 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "6 — 11,5 м³/ч",
+                "head": "6 — 12,8 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "−20…+110 °C",
+                "use": "Теплоснабжение и отопление, Кондиционирование"
+            }
         },
         {
             "id": "shinhoo-basic",
@@ -6710,7 +8519,23 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "tags": [
+                "4 — 49 м³/ч",
+                "8,12 — 20 м",
+                "+2…+110 °C",
+                "в наличии"
+            ],
+            "compare": {
+                "impeller": "по каталогу",
+                "dn": "по каталогу",
+                "flow": "4 — 49 м³/ч",
+                "head": "8,12 — 20 м",
+                "power": "по каталогу",
+                "free_pass": "—",
+                "medium": "+2…+110 °C",
+                "use": "Теплоснабжение и отопление, Кондиционирование"
+            }
         }
     ]
 }

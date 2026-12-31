@@ -13,6 +13,7 @@ class DataManager {
             'templates' => $this->root . '/templates.json',
             'pages'     => $this->root . '/pages.json',
             'settings'  => $this->root . '/settings.json',
+            'hubs'      => $this->root . '/hubs.json',
         );
         $this->data = array();
         $this->loadAll();
@@ -23,6 +24,7 @@ class DataManager {
         $this->data['templates'] = $this->readJson($this->files['templates'], array());
         $this->data['pages']     = $this->readJson($this->files['pages'],     array());
         $this->data['settings']  = $this->readJson($this->files['settings'],  array());
+        $this->data['hubs'] = $this->readJson($this->files['hubs'], array());
     }
 
     private function readJson($path, $default) {
@@ -65,6 +67,11 @@ class DataManager {
         $brand = $this->getBrand($brandId);
         return ($brand && isset($brand['categories'])) ? $brand['categories'] : array();
     }
+
+    public function getHub($brandId, $key) {
+    return $this->data['hubs'][$brandId . '/' . $key] ?? null;
+    }
+    
     public function addCategory($brandId, $key, $label, $href = null) {
         foreach ($this->data['config']['brands'] as &$brand) {
             if ($brand['id'] !== $brandId) continue;
