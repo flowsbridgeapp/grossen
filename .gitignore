@@ -5,3 +5,4 @@ Thumbs.db
 # Игнорируем всё в папке vendor, если она появится
 vendor/
 
+downloaded_images/

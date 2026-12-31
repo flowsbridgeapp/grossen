@@ -44,8 +44,8 @@ function hub_app_label($id, $apps) {
 
 // Вспомогательная: путь к изображению серии (fallback на placeholder)
 function hub_series_img($s) {
-    $slug = strtolower(preg_replace('/[^a-zA-Z0-9]/', '', $s['code'] ?? ''));
-    return 'img/' . ($slug ?: 'placeholder') . '.webp';
+    $id = $s['id'] ?? '';
+    return 'img/' . ($id ?: 'placeholder') . '.webp';
 }
 ?>
 
