@@ -1,0 +1,21 @@
+{
+    "preset": "default",
+    "colors": {
+        "--ref-ink": "#1A1F26",
+        "--ref-ink-muted": "#6B7280",
+        "--ref-ink-soft": "#9CA3AF",
+        "--ref-bg": "#FFFFFF",
+        "--ref-bg-soft": "#F7F8FA",
+        "--ref-bg-tint": "#F1F3F5",
+        "--ref-border": "#EAECEF",
+        "--ref-accent": "#0093D0",
+        "--ref-accent-ink": "#004F9E",
+        "--ref-warn": "#E5A94A",
+        "--ref-ok": "#3FA863",
+        "--ref-fuchsia": "#D63384",
+        "--ref-fuchsia-ink": "#A32066",
+        "--ref-inverse": "#2E9A6F",
+        "--ref-inverse-ink": "#1A6A4B"
+    },
+    "updated_at": "2026-10-13 06:56:03"
+}

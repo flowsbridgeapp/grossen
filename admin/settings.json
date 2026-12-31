@@ -1,0 +1,30 @@
+{
+    "site_name": "Grossen Grupp",
+    "site_tagline": "Официальный дилер VANDJORD, VAG, АДЛ",
+    "default_title": "GROSSEN GRUPP — Официальный дилер VANDJORD | Насосное оборудование",
+    "default_description": "Поставка насосного оборудования Vandjord, VAG, АДЛ. Проектирование, монтаж, сервис. Официальный дистрибьютор в России.",
+    "phone_main": "8 (495) 580-95-89",
+    "phone_service": "8 (342) 214-21-14",
+    "phone_mobile": "8 915 260-35-19",
+    "email_main": "info@grossen.ru",
+    "email_moscow": "moscow@grossen.ru",
+    "email_service": "service@grossen.ru",
+    "email_logistics": "ermakov@grossen.ru",
+    "email_service_center": "kkuzvacheva@grossen.ru",
+    "telegram": "@A_leksey27",
+    "address_moscow": "г. Москва, ул. Флотская, 5Б, оф. 203",
+    "address_perm": "г. Пермь, ул. Дзержинского, 47",
+    "work_hours": "Пн-Пт 09:00 — 18:00",
+    "catalog_pdf_url": "",
+    "brands_official": [
+        "VANDJORD",
+        "VAG",
+        "АДЛ",
+        "Спецнефтемаш"
+    ],
+    "service_centers": [
+        "VANDJORD",
+        "GRUNDFOS",
+        "РИДАН"
+    ]
+}

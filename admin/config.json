@@ -1,0 +1,222 @@
+{
+    "brands": [
+        {
+            "id": "vandjord",
+            "label": "Vandjord",
+            "ready": true,
+            "categories": [
+                {
+                    "key": "crv",
+                    "label": "Вертикальные многоступенчатые CRV, CRV-N",
+                    "href": "vandjord/nasosy-crv-crv-n/index.php",
+                    "images": []
+                },
+                {
+                    "key": "centro",
+                    "label": "Центробежные насосы",
+                    "href": "vandjord/centrobezhnye-nasosy/index.php",
+                    "images": []
+                },
+                {
+                    "key": "drenazh",
+                    "label": "Дренажные и канализационные насосы",
+                    "href": "vandjord/drenazh-kanalizatsiya/index.php",
+                    "images": []
+                },
+                {
+                    "key": "ustanovki",
+                    "label": "Установки повышения давления",
+                    "href": "vandjord/ustanovki-povysheniya-davleniya/index.php",
+                    "images": []
+                },
+                {
+                    "key": "dozirovanie",
+                    "label": "Дозировочные насосы",
+                    "href": "vandjord/dozirovochnye-nasosy/index.php",
+                    "images": []
+                },
+                {
+                    "key": "avtomatika",
+                    "label": "Автоматика и принадлежности",
+                    "href": "vandjord/avtomatica-i-prinadlezhnosti/index.php",
+                    "images": []
+                }
+            ]
+        },
+        {
+            "id": "grossen",
+            "label": "GROSSEN",
+            "ready": false,
+            "categories": [
+                {
+                    "key": "emkosti",
+                    "label": "Емкости стальные РГСМ",
+                    "href": null,
+                    "images": []
+                },
+                {
+                    "key": "stanc-dav",
+                    "label": "Станции повышения давления GROSSEN",
+                    "href": null,
+                    "images": []
+                },
+                {
+                    "key": "vodootliv",
+                    "label": "Водоотливные установки GROSSEN",
+                    "href": null,
+                    "images": []
+                },
+                {
+                    "key": "shkafy",
+                    "label": "Шкафы управления GROSSEN",
+                    "href": null,
+                    "images": []
+                }
+            ]
+        },
+        {
+            "id": "grundfos",
+            "label": "Grundfos",
+            "ready": false,
+            "categories": [
+                {
+                    "key": "vertical-multi",
+                    "label": "Вертикальные многоступенчатые",
+                    "href": "grundfos/vertical-multi/index.php",
+                    "images": []
+                },
+                {
+                    "key": "inline-single",
+                    "label": "Одноступенчатые «ин-лайн»",
+                    "href": "grundfos/inline-single/index.php",
+                    "images": []
+                },
+                {
+                    "key": "end-suction",
+                    "label": "Консольные и консольно-моноблочные",
+                    "href": "grundfos/end-suction/index.php",
+                    "images": []
+                },
+                {
+                    "key": "horizontal-multi",
+                    "label": "Горизонтальные многоступенчатые",
+                    "href": "grundfos/horizontal-multi/index.php",
+                    "images": []
+                },
+                {
+                    "key": "circulators",
+                    "label": "Циркуляционные насосы",
+                    "href": "grundfos/circulators/index.php",
+                    "images": []
+                },
+                {
+                    "key": "semi-submersible",
+                    "label": "Полупогружные насосы",
+                    "href": "grundfos/semi-submersible/index.php",
+                    "images": []
+                },
+                {
+                    "key": "booster-sets",
+                    "label": "Установки повышения давления",
+                    "href": "grundfos/booster-sets/index.php",
+                    "images": []
+                },
+                {
+                    "key": "firefighting",
+                    "label": "Насосные установки пожаротушения",
+                    "href": "grundfos/firefighting/index.php",
+                    "images": []
+                },
+                {
+                    "key": "dosing",
+                    "label": "Дозировочные насосы",
+                    "href": "grundfos/dosing/index.php",
+                    "images": []
+                },
+                {
+                    "key": "submersible",
+                    "label": "Погружные и канализационные",
+                    "href": "grundfos/submersible/index.php",
+                    "images": []
+                }
+            ]
+        },
+        {
+            "id": "ridan",
+            "label": "РИДАН",
+            "ready": false,
+            "categories": [
+                {
+                    "key": "centrifugal",
+                    "label": "Центробежные насосы",
+                    "href": "ridan/centrifugal/index.php",
+                    "images": []
+                },
+                {
+                    "key": "circulators",
+                    "label": "Циркуляционные насосы",
+                    "href": "ridan/circulators/index.php",
+                    "images": []
+                },
+                {
+                    "key": "drainage",
+                    "label": "Дренажные насосы",
+                    "href": "ridan/drainage/index.php",
+                    "images": []
+                }
+            ]
+        },
+        {
+            "id": "vag",
+            "label": "VAG Armaturen",
+            "ready": false,
+            "categories": [
+                {
+                    "key": "vag-soon",
+                    "label": "Раздел в разработке",
+                    "href": null,
+                    "images": []
+                }
+            ]
+        },
+        {
+            "id": "adl",
+            "label": "АДЛ",
+            "ready": false,
+            "categories": [
+                {
+                    "key": "adl-soon",
+                    "label": "Раздел в разработке",
+                    "href": null,
+                    "images": []
+                }
+            ]
+        },
+        {
+            "id": "tecofi",
+            "label": "TECOFI",
+            "ready": false,
+            "categories": [
+                {
+                    "key": "tecofi-soon",
+                    "label": "Раздел в разработке",
+                    "href": null,
+                    "images": []
+                }
+            ]
+        },
+        {
+            "id": "shinhoo",
+            "label": "SHINHOO",
+            "ready": true,
+            "categories": [
+                {
+                    "key": "circulators",
+                    "label": "Циркуляционные насосы",
+                    "href": "shinhoo/circulators/index.php",
+                    "images": []
+                }
+            ]
+        }
+    ]
+}

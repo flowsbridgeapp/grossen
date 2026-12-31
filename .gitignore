@@ -1,0 +1,7 @@
+*.log
+.DS_Store
+Thumbs.db
+.env
+# Игнорируем всё в папке vendor, если она появится
+vendor/
+

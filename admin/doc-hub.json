@@ -1,0 +1,103 @@
+{
+    "categories": [
+        {
+            "id": "catalogs",
+            "title": "Каталоги оборудования",
+            "docs": [
+                {
+                    "name": "Каталог насосов Grundfos CR, CRI, CRN",
+                    "file": "catalog-grundfos-cr.pdf",
+                    "type": "pdf"
+                },
+                {
+                    "name": "Каталог насосного оборудования VANDJORD",
+                    "file": "catalog-vandjord.pdf",
+                    "type": "pdf"
+                },
+                {
+                    "name": "Каталог арматуры VAG",
+                    "file": "catalog-vag.pdf",
+                    "type": "pdf"
+                },
+                {
+                    "name": "Каталог теплообменников РИДАН",
+                    "file": "catalog-ridan.pdf",
+                    "type": "pdf"
+                }
+            ]
+        },
+        {
+            "id": "questionnaires",
+            "title": "Опросные листы",
+            "docs": [
+                {
+                    "name": "Опросный лист на насосные установки",
+                    "file": "oprosnik-nasos.pdf",
+                    "type": "pdf"
+                },
+                {
+                    "name": "Опросный лист на КНС (Канализационные насосные станции)",
+                    "file": "oprosnik-kns.pdf",
+                    "type": "pdf"
+                },
+                {
+                    "name": "Опросный лист на пластинчатые теплообменники",
+                    "file": "oprosnik-teploobmenniki.xlsx",
+                    "type": "xlsx"
+                }
+            ]
+        },
+        {
+            "id": "certificates",
+            "title": "Сертификаты и разрешения",
+            "docs": [
+                {
+                    "name": "Сертификат официального дилера GRUNDFOS",
+                    "file": "sert-grundfos.pdf",
+                    "type": "pdf"
+                },
+                {
+                    "name": "Сертификат официального дилера VANDJORD",
+                    "file": "sert-vandjord.pdf",
+                    "type": "pdf"
+                },
+                {
+                    "name": "Сертификат соответствия ГОСТ на продукцию VAG",
+                    "file": "sert-vag-gost.pdf",
+                    "type": "pdf"
+                },
+                {
+                    "name": "Декларация соответствия ТР ТС (насосы)",
+                    "file": "declaraciya-trts.pdf",
+                    "type": "pdf"
+                }
+            ]
+        },
+        {
+            "id": "company",
+            "title": "Реквизиты и договоры",
+            "docs": [
+                {
+                    "name": "Карточка предприятия (Реквизиты)",
+                    "file": "requisites.docx",
+                    "type": "docx"
+                },
+                {
+                    "name": "Образец договора поставки оборудования",
+                    "file": "dogovor-postavki.docx",
+                    "type": "docx"
+                },
+                {
+                    "name": "Согласие на обработку персональных данных",
+                    "file": "soglasie-pd.pdf",
+                    "type": "pdf"
+                },
+                {
+                    "name": "Референц-лист Vandjord 2023-2026",
+                    "file": "Vandjord-2023-2026.docx",
+                    "type": "docx"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,750 @@
+[
+  {
+    "id": "rv",
+    "code": "RV",
+    "name": "Насосы одноступенчатые вертикальные ин-лайн RV Ридан",
+    "brand_id": "ridan",
+    "category_key": "rv",
+    "equipment_type": "centrifugal",
+    "applications": [
+      "water-supply",
+      "heating",
+      "cooling",
+      "industrial",
+      "pressure-boosting"
+    ],
+    "in_stock": null,
+    "flow_max": 900,
+    "flow_label": "до 900 м³/ч",
+    "head_max": 81,
+    "head_label": "до 81 м",
+    "pressure_max": 16,
+    "pressure_label": "до 16 бар",
+    "temp_range": null,
+    "analog": null,
+    "page_url": null,
+    "specs": [
+      {
+        "group": "Общие параметры",
+        "items": [
+          {
+            "label": "Вид оборудования",
+            "value": "Насосы одноступенчатые вертикальные ин-лайн RV Ридан"
+          },
+          {
+            "label": "Серия",
+            "value": "RV"
+          },
+          {
+            "label": "Диаметр присоединения",
+            "value": "DN 32 – DN 300"
+          },
+          {
+            "label": "Макс. рабочее давление",
+            "value": "PN 16"
+          },
+          {
+            "label": "Номинальный расход",
+            "value": "12,5 – 900 м³/ч"
+          },
+          {
+            "label": "Номинальный напор",
+            "value": "10 – 81 м"
+          }
+        ]
+      },
+      {
+        "group": "Материалы и конструкция",
+        "items": [
+          {
+            "label": "Торцевое уплотнение",
+            "value": "C/WC/EPDM"
+          }
+        ]
+      },
+      {
+        "group": "Электродвигатель",
+        "items": [
+          {
+            "label": "Номинальная мощность P2",
+            "value": "1,1 – 200 кВт"
+          },
+          {
+            "label": "Напряжение питания",
+            "value": "3х380 В, 50 Гц"
+          },
+          {
+            "label": "Номинальный ток",
+            "value": "2,4 – 355,65 А"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rmv",
+    "code": "RMV",
+    "name": "Насосы вертикальные многоступенчатые RMV Ридан",
+    "brand_id": "ridan",
+    "category_key": "rmv",
+    "equipment_type": "centrifugal",
+    "applications": [
+      "water-supply",
+      "heating",
+      "cooling",
+      "industrial",
+      "pressure-boosting"
+    ],
+    "in_stock": null,
+    "flow_max": 95,
+    "flow_label": "до 95 м³/ч",
+    "head_max": 250,
+    "head_label": "до 250 м",
+    "pressure_max": 40,
+    "pressure_label": "до 40 бар",
+    "temp_range": null,
+    "analog": null,
+    "page_url": null,
+    "specs": [
+      {
+        "group": "Общие параметры",
+        "items": [
+          {
+            "label": "Вид оборудования",
+            "value": "Насосы вертикальные многоступенчатые RMV Ридан"
+          },
+          {
+            "label": "Серия",
+            "value": "RMV"
+          },
+          {
+            "label": "Диаметр присоединения",
+            "value": "DN 25 – DN 100"
+          },
+          {
+            "label": "Макс. рабочее давление",
+            "value": "PN 25 – PN 40"
+          },
+          {
+            "label": "Номинальный расход",
+            "value": "1 – 95 м³/ч"
+          },
+          {
+            "label": "Номинальный напор",
+            "value": "8 – 250 м"
+          }
+        ]
+      },
+      {
+        "group": "Материалы и конструкция",
+        "items": [
+          {
+            "label": "Торцевое уплотнение",
+            "value": "SiC/SiC/EPDM"
+          }
+        ]
+      },
+      {
+        "group": "Электродвигатель",
+        "items": [
+          {
+            "label": "Номинальная мощность P2",
+            "value": "0,37 – 55 кВт"
+          },
+          {
+            "label": "Напряжение питания",
+            "value": "3х380 В, 50 Гц"
+          },
+          {
+            "label": "Номинальный ток",
+            "value": "0,95 – 98,46 А"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rw",
+    "code": "RW",
+    "name": "Насосы циркуляционные с мокрым ротором RW Ридан",
+    "brand_id": "ridan",
+    "category_key": "rw",
+    "equipment_type": "circulator",
+    "applications": [
+      "heating",
+      "cooling",
+      "hot-water"
+    ],
+    "in_stock": null,
+    "flow_max": null,
+    "flow_label": null,
+    "head_max": null,
+    "head_label": null,
+    "pressure_max": 10,
+    "pressure_label": "до 10 бар",
+    "temp_range": null,
+    "analog": null,
+    "page_url": null,
+    "specs": [
+      {
+        "group": "Общие параметры",
+        "items": [
+          {
+            "label": "Вид оборудования",
+            "value": "Насосы циркуляционные с мокрым ротором RW Ридан"
+          },
+          {
+            "label": "Серия",
+            "value": "RW"
+          },
+          {
+            "label": "Диаметр присоединения",
+            "value": "DN 15 – DN 80"
+          },
+          {
+            "label": "Макс. рабочее давление",
+            "value": "PN 10"
+          }
+        ]
+      },
+      {
+        "group": "Материалы и конструкция",
+        "items": [
+          {
+            "label": "Материал корпуса",
+            "value": "Латунь; Чугун"
+          }
+        ]
+      },
+      {
+        "group": "Электродвигатель",
+        "items": [
+          {
+            "label": "Мощность P1",
+            "value": "60 – 1300 Вт"
+          },
+          {
+            "label": "Напряжение питания",
+            "value": "1х220 В, 50 Гц; 3х380 В, 50 Гц"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rmhi",
+    "code": "RMHI",
+    "name": "Насосы горизонтальные многоступенчатые RMHI Ридан",
+    "brand_id": "ridan",
+    "category_key": "rmhi",
+    "equipment_type": "centrifugal",
+    "applications": [
+      "water-supply",
+      "heating",
+      "cooling",
+      "industrial",
+      "pressure-boosting"
+    ],
+    "in_stock": null,
+    "flow_max": 20,
+    "flow_label": "до 20 м³/ч",
+    "head_max": 50,
+    "head_label": "до 50 м",
+    "pressure_max": 10,
+    "pressure_label": "до 10 бар",
+    "temp_range": null,
+    "analog": null,
+    "page_url": null,
+    "specs": [
+      {
+        "group": "Общие параметры",
+        "items": [
+          {
+            "label": "Вид оборудования",
+            "value": "Насосы горизонтальные многоступенчатые RMHI Ридан"
+          },
+          {
+            "label": "Серия",
+            "value": "RMHI"
+          },
+          {
+            "label": "Присоединение",
+            "value": "G1 – G2 (резьба)"
+          },
+          {
+            "label": "Макс. рабочее давление",
+            "value": "PN 10"
+          },
+          {
+            "label": "Номинальный расход",
+            "value": "2 – 20 м³/ч"
+          },
+          {
+            "label": "Номинальный напор",
+            "value": "10 – 50 м"
+          }
+        ]
+      },
+      {
+        "group": "Материалы и конструкция",
+        "items": [
+          {
+            "label": "Торцевое уплотнение",
+            "value": "SiC/SiC/EPDM"
+          }
+        ]
+      },
+      {
+        "group": "Электродвигатель",
+        "items": [
+          {
+            "label": "Номинальная мощность P2",
+            "value": "0,37 – 3,5 кВт"
+          },
+          {
+            "label": "Напряжение питания",
+            "value": "3х380 В, 50 Гц"
+          },
+          {
+            "label": "Номинальный ток",
+            "value": "0,95 – 7,19 А"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rd",
+    "code": "RD",
+    "name": "Насосы погружные дренажные RD Ридан",
+    "brand_id": "ridan",
+    "category_key": "rd",
+    "equipment_type": "submersible",
+    "applications": [
+      "drainage"
+    ],
+    "in_stock": null,
+    "flow_max": 12,
+    "flow_label": "до 12 м³/ч",
+    "head_max": 11,
+    "head_label": "до 11 м",
+    "pressure_max": null,
+    "pressure_label": null,
+    "temp_range": null,
+    "analog": null,
+    "page_url": null,
+    "specs": [
+      {
+        "group": "Общие параметры",
+        "items": [
+          {
+            "label": "Вид оборудования",
+            "value": "Насосы погружные дренажные RD Ридан"
+          },
+          {
+            "label": "Серия",
+            "value": "RD"
+          },
+          {
+            "label": "Номинальный расход",
+            "value": "12 м³/ч"
+          },
+          {
+            "label": "Номинальный напор",
+            "value": "11 м"
+          }
+        ]
+      },
+      {
+        "group": "Материалы и конструкция",
+        "items": [
+          {
+            "label": "Торцевое уплотнение",
+            "value": "SiC/SiC/FKM"
+          }
+        ]
+      },
+      {
+        "group": "Электродвигатель",
+        "items": [
+          {
+            "label": "Номинальная мощность P2",
+            "value": "0,75 кВт"
+          },
+          {
+            "label": "Напряжение питания",
+            "value": "3х380 В 50 Гц"
+          },
+          {
+            "label": "Номинальный ток",
+            "value": "2 А"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rwe",
+    "code": "RWE",
+    "name": "Насосы циркуляционные с мокрым ротором и электронным регулированием RWE Ридан",
+    "brand_id": "ridan",
+    "category_key": "rwe",
+    "equipment_type": "circulator",
+    "applications": [
+      "heating",
+      "cooling",
+      "hot-water"
+    ],
+    "in_stock": null,
+    "flow_max": null,
+    "flow_label": null,
+    "head_max": null,
+    "head_label": null,
+    "pressure_max": 10,
+    "pressure_label": "до 10 бар",
+    "temp_range": null,
+    "analog": null,
+    "page_url": null,
+    "specs": [
+      {
+        "group": "Общие параметры",
+        "items": [
+          {
+            "label": "Вид оборудования",
+            "value": "Насосы циркуляционные с мокрым ротором и электронным регулированием RWE Ридан"
+          },
+          {
+            "label": "Серия",
+            "value": "RWE"
+          },
+          {
+            "label": "Диаметр присоединения",
+            "value": "DN 15 – DN 65"
+          },
+          {
+            "label": "Макс. рабочее давление",
+            "value": "PN 10"
+          }
+        ]
+      },
+      {
+        "group": "Материалы и конструкция",
+        "items": [
+          {
+            "label": "Материал корпуса",
+            "value": "Латунь; Чугун"
+          }
+        ]
+      },
+      {
+        "group": "Электродвигатель",
+        "items": [
+          {
+            "label": "Мощность P1",
+            "value": "9 – 1365 Вт"
+          },
+          {
+            "label": "Напряжение питания",
+            "value": "1х220 В, 50 Гц"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rmvi",
+    "code": "RMVI",
+    "name": "Насосы вертикальные многоступенчатые RMVI Ридан",
+    "brand_id": "ridan",
+    "category_key": "rmvi",
+    "equipment_type": "centrifugal",
+    "applications": [
+      "water-supply",
+      "heating",
+      "cooling",
+      "industrial",
+      "pressure-boosting"
+    ],
+    "in_stock": null,
+    "flow_max": 95,
+    "flow_label": "до 95 м³/ч",
+    "head_max": 250,
+    "head_label": "до 250 м",
+    "pressure_max": null,
+    "pressure_label": null,
+    "temp_range": null,
+    "analog": null,
+    "page_url": null,
+    "specs": [
+      {
+        "group": "Общие параметры",
+        "items": [
+          {
+            "label": "Вид оборудования",
+            "value": "Насосы вертикальные многоступенчатые RMVI Ридан"
+          },
+          {
+            "label": "Серия",
+            "value": "RMVI"
+          },
+          {
+            "label": "Диаметр присоединения",
+            "value": "DN 25 – DN 100"
+          },
+          {
+            "label": "Номинальный расход",
+            "value": "1 – 95 м³/ч"
+          },
+          {
+            "label": "Номинальный напор",
+            "value": "8 – 250 м"
+          }
+        ]
+      },
+      {
+        "group": "Материалы и конструкция",
+        "items": [
+          {
+            "label": "Торцевое уплотнение",
+            "value": "SiC/SiC/EPDM"
+          }
+        ]
+      },
+      {
+        "group": "Электродвигатель",
+        "items": [
+          {
+            "label": "Номинальная мощность P2",
+            "value": "0,37 – 55 кВт"
+          },
+          {
+            "label": "Напряжение питания",
+            "value": "3х380 В, 50 Гц"
+          },
+          {
+            "label": "Номинальный ток",
+            "value": "0,95 – 98,46 А"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rh",
+    "code": "RH",
+    "name": "Насосы одноступенчатые горизонтальные RH",
+    "brand_id": "ridan",
+    "category_key": "rh",
+    "equipment_type": "centrifugal",
+    "applications": [
+      "water-supply",
+      "heating",
+      "cooling",
+      "industrial",
+      "pressure-boosting"
+    ],
+    "in_stock": null,
+    "flow_max": 600,
+    "flow_label": "до 600 м³/ч",
+    "head_max": 130,
+    "head_label": "до 130 м",
+    "pressure_max": null,
+    "pressure_label": null,
+    "temp_range": null,
+    "analog": null,
+    "page_url": null,
+    "specs": [
+      {
+        "group": "Общие параметры",
+        "items": [
+          {
+            "label": "Вид оборудования",
+            "value": "Насосы одноступенчатые горизонтальные RH"
+          },
+          {
+            "label": "Серия",
+            "value": "RH"
+          },
+          {
+            "label": "Номинальный расход",
+            "value": "17 – 600 м³/ч"
+          },
+          {
+            "label": "Номинальный напор",
+            "value": "4 – 130 м"
+          }
+        ]
+      },
+      {
+        "group": "Материалы и конструкция",
+        "items": [
+          {
+            "label": "Торцевое уплотнение",
+            "value": "SiC/SiC/EPDM"
+          }
+        ]
+      },
+      {
+        "group": "Электродвигатель",
+        "items": [
+          {
+            "label": "Номинальная мощность P2",
+            "value": "0,75 – 200 кВт"
+          },
+          {
+            "label": "Напряжение питания",
+            "value": "3х380 В, 50 Гц"
+          },
+          {
+            "label": "Номинальный ток",
+            "value": "2,03 – 348 А"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rhk",
+    "code": "RHK",
+    "name": "Насосы одноступенчатые горизонтальные RHK",
+    "brand_id": "ridan",
+    "category_key": "rhk",
+    "equipment_type": "centrifugal",
+    "applications": [
+      "water-supply",
+      "heating",
+      "cooling",
+      "industrial",
+      "pressure-boosting"
+    ],
+    "in_stock": null,
+    "flow_max": 1500,
+    "flow_label": "до 1500 м³/ч",
+    "head_max": 136,
+    "head_label": "до 136 м",
+    "pressure_max": null,
+    "pressure_label": null,
+    "temp_range": null,
+    "analog": null,
+    "page_url": null,
+    "specs": [
+      {
+        "group": "Общие параметры",
+        "items": [
+          {
+            "label": "Вид оборудования",
+            "value": "Насосы одноступенчатые горизонтальные RHK"
+          },
+          {
+            "label": "Серия",
+            "value": "RHK"
+          },
+          {
+            "label": "Номинальный расход",
+            "value": "17 – 1500 м³/ч"
+          },
+          {
+            "label": "Номинальный напор",
+            "value": "4 – 136 м"
+          }
+        ]
+      },
+      {
+        "group": "Материалы и конструкция",
+        "items": [
+          {
+            "label": "Торцевое уплотнение",
+            "value": "SiC/SiC/EPDM"
+          }
+        ]
+      },
+      {
+        "group": "Электродвигатель",
+        "items": [
+          {
+            "label": "Номинальная мощность P2",
+            "value": "0,75 – 315 кВт"
+          },
+          {
+            "label": "Напряжение питания",
+            "value": "3х380 В, 50 Гц"
+          },
+          {
+            "label": "Номинальный ток",
+            "value": "2,03 – 556 А"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drainage-kit",
+    "code": "WaterJump-2RS",
+    "name": "Комплект для дренажной насосной установки (станции)",
+    "brand_id": "ridan",
+    "category_key": "drainage-kit",
+    "equipment_type": "drainage-set",
+    "applications": [
+      "drainage"
+    ],
+    "in_stock": null,
+    "flow_max": 12,
+    "flow_label": "до 12 м³/ч",
+    "head_max": 11,
+    "head_label": "до 11 м",
+    "pressure_max": null,
+    "pressure_label": null,
+    "temp_range": null,
+    "analog": null,
+    "page_url": null,
+    "specs": [
+      {
+        "group": "Общие параметры",
+        "items": [
+          {
+            "label": "Вид оборудования",
+            "value": "Комплект для дренажной насосной установки (станции)"
+          },
+          {
+            "label": "Серия",
+            "value": "WaterJump-2RS"
+          },
+          {
+            "label": "Номинальный расход",
+            "value": "12 м³/ч"
+          },
+          {
+            "label": "Номинальный напор",
+            "value": "11 м"
+          }
+        ]
+      },
+      {
+        "group": "Материалы и конструкция",
+        "items": [
+          {
+            "label": "Торцевое уплотнение",
+            "value": "SiC/SiC/FKM"
+          }
+        ]
+      },
+      {
+        "group": "Электродвигатель",
+        "items": [
+          {
+            "label": "Номинальная мощность P2",
+            "value": "0,75 кВт"
+          },
+          {
+            "label": "Напряжение питания",
+            "value": "3х380 В 50 Гц"
+          },
+          {
+            "label": "Номинальный ток",
+            "value": "2 А"
+          }
+        ]
+      }
+    ]
+  }
+]

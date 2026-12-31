@@ -1,0 +1,226 @@
+[
+  {
+    "id": "shinhoo-mega",
+    "code": "MEGA",
+    "name": "Энергоэффективные циркуляционные насосы Shinhoo MEGA",
+    "brand_id": "shinhoo",
+    "category_key": "mega",
+    "equipment_type": "centrifugal",
+    "applications": ["heating", "air-conditioning"],
+    "in_stock": true,
+    "flow_max": 11,
+    "flow_label": "6 — 11 м³/ч",
+    "head_max": 10,
+    "head_label": "6 — 10 м",
+    "pressure_max": 10,
+    "pressure_label": "10 бар",
+    "temp_range": "−30…+110 °C",
+    "analog": null,
+    "page_url": "product/tsirkulyatsionnye-nasosy-shinhoo/energoeffektivnye-nasosy-shinhoo/mega/",
+    "specs": [
+      {
+        "group": "Общие параметры",
+        "items": [
+          {"label": "Вид оборудования", "value": "Энергоэффективный циркуляционный насос с «мокрым» ротором"},
+          {"label": "Тип оборудования", "value": "MEGA"},
+          {"label": "Максимальный расход", "value": "6 — 11 м³/ч"},
+          {"label": "Максимальный напор", "value": "6 — 10 м"},
+          {"label": "Макс. рабочее давление", "value": "10 бар"},
+          {"label": "Диапазон температур жидкости", "value": "−30 … +110 °C"},
+          {"label": "Макс. температура окружающей среды", "value": "+40 °C"},
+          {"label": "Класс электропотребления (EEI)", "value": "≤ 0,23"}
+        ]
+      },
+      {
+        "group": "Материалы и конструкция",
+        "items": [
+          {"label": "Материал корпуса", "value": "Чугун с катафорезным покрытием"},
+          {"label": "Материал рабочего колеса", "value": "Композит PES / нержавеющая сталь"},
+          {"label": "Вал", "value": "Нержавеющая сталь"},
+          {"label": "Монтажная длина", "value": "180 — 220 мм"},
+          {"label": "Размер всасывающего патрубка", "value": "G 1 1/2″ — G 2″ / DN 40"},
+          {"label": "Размер напорного патрубка", "value": "G 1 1/2″ — G 2″ / DN 40"}
+        ]
+      },
+      {
+        "group": "Электродвигатель",
+        "items": [
+          {"label": "Номинальная мощность P2", "value": "6 — 185 Вт"},
+          {"label": "Номинальное напряжение", "value": "1 × 230 В"},
+          {"label": "Частота питающей сети", "value": "50 Гц"},
+          {"label": "Степень защиты (IEC 34-5)", "value": "IP42"},
+          {"label": "Класс изоляции (IEC 85)", "value": "H"},
+          {"label": "Класс энергоэффективности", "value": "EEI ≤ 0,23"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shinhoo-mega-s",
+    "code": "MEGA S",
+    "name": "Энергоэффективные циркуляционные насосы Shinhoo MEGA S",
+    "brand_id": "shinhoo",
+    "category_key": "mega-s",
+    "equipment_type": "centrifugal",
+    "applications": ["heating", "air-conditioning"],
+    "in_stock": true,
+    "flow_max": 35,
+    "flow_label": "32,5 — 35 м³/ч",
+    "head_max": 18,
+    "head_label": "12 — 18 м",
+    "pressure_max": 10,
+    "pressure_label": "10 бар",
+    "temp_range": "+2…+110 °C",
+    "analog": null,
+    "page_url": "product/tsirkulyatsionnye-nasosy-shinhoo/energoeffektivnye-nasosy-shinhoo/mega-s/",
+    "specs": [
+      {
+        "group": "Общие параметры",
+        "items": [
+          {"label": "Вид оборудования", "value": "Энергоэффективный циркуляционный насос с «мокрым» ротором"},
+          {"label": "Тип оборудования", "value": "MEGA S"},
+          {"label": "Максимальный расход", "value": "32,5 — 35 м³/ч"},
+          {"label": "Максимальный напор", "value": "12 — 18 м"},
+          {"label": "Макс. рабочее давление", "value": "10 бар"},
+          {"label": "Диапазон температур жидкости", "value": "+2 … +110 °C"},
+          {"label": "Макс. температура окружающей среды", "value": "+40 °C"},
+          {"label": "Класс электропотребления (EEI)", "value": "≤ 0,23"}
+        ]
+      },
+      {
+        "group": "Материалы и конструкция",
+        "items": [
+          {"label": "Материал корпуса", "value": "Чугун с катафорезным покрытием"},
+          {"label": "Вал", "value": "Нержавеющая сталь"},
+          {"label": "Монтажная длина", "value": "280 — 342 мм"},
+          {"label": "Размер всасывающего патрубка", "value": "DN 50 / DN 65"},
+          {"label": "Размер напорного патрубка", "value": "DN 50 / DN 65"}
+        ]
+      },
+      {
+        "group": "Электродвигатель",
+        "items": [
+          {"label": "Номинальная мощность P2", "value": "35 — 750 Вт"},
+          {"label": "Номинальное напряжение", "value": "1 × 230 В"},
+          {"label": "Номинальный ток", "value": "0,28 — 3,4 А"},
+          {"label": "Частота питающей сети", "value": "50 Гц"},
+          {"label": "Степень защиты (IEC 34-5)", "value": "IPX4D (EN 60529)"},
+          {"label": "Класс изоляции (IEC 85)", "value": "H"},
+          {"label": "Класс энергоэффективности", "value": "EEI ≤ 0,23"},
+          {"label": "Управление и защита", "value": "12 режимов управления, 15 функций защиты, Modbus"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shinhoo-mega-plus",
+    "code": "MEGA+",
+    "name": "Энергоэффективные циркуляционные насосы Shinhoo MEGA+",
+    "brand_id": "shinhoo",
+    "category_key": "mega-plus",
+    "equipment_type": "centrifugal",
+    "applications": ["heating", "air-conditioning"],
+    "in_stock": true,
+    "flow_max": 11.5,
+    "flow_label": "6 — 11,5 м³/ч",
+    "head_max": 12.8,
+    "head_label": "6 — 12,8 м",
+    "pressure_max": 10,
+    "pressure_label": "10 бар",
+    "temp_range": "−20…+110 °C",
+    "analog": null,
+    "page_url": "product/tsirkulyatsionnye-nasosy-shinhoo/energoeffektivnye-nasosy-shinhoo/mega-/",
+    "specs": [
+      {
+        "group": "Общие параметры",
+        "items": [
+          {"label": "Вид оборудования", "value": "Энергоэффективный циркуляционный насос с «мокрым» ротором"},
+          {"label": "Тип оборудования", "value": "MEGA+"},
+          {"label": "Максимальный расход", "value": "6 — 11,5 м³/ч"},
+          {"label": "Максимальный напор", "value": "6 — 12,8 м"},
+          {"label": "Макс. рабочее давление", "value": "10 бар"},
+          {"label": "Диапазон температур жидкости", "value": "−20 … +110 °C"},
+          {"label": "Макс. температура окружающей среды", "value": "+40 °C"},
+          {"label": "Класс электропотребления (EEI)", "value": "≤ 0,23"}
+        ]
+      },
+      {
+        "group": "Материалы и конструкция",
+        "items": [
+          {"label": "Материал корпуса", "value": "Чугун с катафорезным покрытием"},
+          {"label": "Вал", "value": "Нержавеющая сталь"},
+          {"label": "Монтажная длина", "value": "180 — 220 мм"},
+          {"label": "Размер всасывающего патрубка", "value": "G 1 1/2″ — G 2″ / DN 40"},
+          {"label": "Размер напорного патрубка", "value": "G 1 1/2″ — G 2″ / DN 40"}
+        ]
+      },
+      {
+        "group": "Электродвигатель",
+        "items": [
+          {"label": "Потребляемая мощность P1", "value": "6 — 185 Вт"},
+          {"label": "Номинальное напряжение", "value": "1 × 230 В"},
+          {"label": "Частота питающей сети", "value": "50 Гц"},
+          {"label": "Степень защиты (IEC 34-5)", "value": "IP42"},
+          {"label": "Класс изоляции (IEC 85)", "value": "H"},
+          {"label": "Класс энергоэффективности", "value": "EEI ≤ 0,23"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shinhoo-basic",
+    "code": "BASIC / BASIC PRO",
+    "name": "Стандартные циркуляционные насосы Shinhoo BASIC / BASIC PRO",
+    "brand_id": "shinhoo",
+    "category_key": "basic",
+    "equipment_type": "centrifugal",
+    "applications": ["heating", "air-conditioning"],
+    "in_stock": true,
+    "flow_max": 49,
+    "flow_label": "4 — 49 м³/ч",
+    "head_max": 20,
+    "head_label": "8,12 — 20 м",
+    "pressure_max": 10,
+    "pressure_label": "10 бар",
+    "temp_range": "+2…+110 °C",
+    "analog": null,
+    "page_url": "product/tsirkulyatsionnye-nasosy-shinhoo/standartnye-nasosy-shinhoo/basic/",
+    "specs": [
+      {
+        "group": "Общие параметры",
+        "items": [
+          {"label": "Вид оборудования", "value": "Циркуляционный насос с «мокрым» ротором"},
+          {"label": "Тип оборудования", "value": "BASIC / BASIC PRO"},
+          {"label": "Максимальный расход", "value": "4 — 49 м³/ч"},
+          {"label": "Номинальный расход", "value": "2 — 20 м³/ч"},
+          {"label": "Максимальный напор", "value": "8,12 — 20 м"},
+          {"label": "Номинальный напор", "value": "5 — 16 м"},
+          {"label": "Макс. рабочее давление", "value": "10 бар"},
+          {"label": "Диапазон температур жидкости", "value": "+2 … +110 °C"},
+          {"label": "Макс. температура окружающей среды", "value": "+40 °C"}
+        ]
+      },
+      {
+        "group": "Материалы и конструкция",
+        "items": [
+          {"label": "Материал корпуса", "value": "Чугун с катафорезным покрытием"},
+          {"label": "Вал", "value": "Нержавеющая сталь"},
+          {"label": "Монтажная длина", "value": "180 — 360 мм"},
+          {"label": "Размер всасывающего патрубка", "value": "G 1 1/2″ — G 2″ / DN 32 — DN 80"},
+          {"label": "Размер напорного патрубка", "value": "G 1 1/2″ — G 2″ / DN 32 — DN 80"}
+        ]
+      },
+      {
+        "group": "Электродвигатель",
+        "items": [
+          {"label": "Номинальная мощность P2", "value": "30 — 1300 Вт"},
+          {"label": "Номинальное напряжение", "value": "1 × 230 В / 3 × 380 В"},
+          {"label": "Частота питающей сети", "value": "50 Гц"},
+          {"label": "Степень защиты (IEC 34-5)", "value": "IP44"},
+          {"label": "Класс изоляции (IEC 85)", "value": "H"},
+          {"label": "Класс энергоэффективности", "value": "B / C"}
+        ]
+      }
+    ]
+  }
+]

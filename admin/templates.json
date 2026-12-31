@@ -1,0 +1,6 @@
+[
+  {"id": "home", "name": "Главная страница", "description": "Шаблон главной с hero-каруселью, блоком услуг, каталогом, объектами, новостями и CTA", "header_file": "header.php", "footer_file": "footer.php"},
+  {"id": "default", "name": "Стандартная страница", "description": "Базовый шаблон с хедером и футером", "header_file": "header.php", "footer_file": "footer.php"},
+  {"id": "catalog-hub", "name": "Хаб каталога бренда", "description": "Страница-каталог со списком категорий/серий", "header_file": "header.php", "footer_file": "footer.php"},
+  {"id": "series-card", "name": "Карточка серии", "description": "Страница конкретной серии оборудования", "header_file": "header.php", "footer_file": "footer.php"}
+]
